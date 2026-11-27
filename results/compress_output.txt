@@ -1,0 +1,7 @@
+seed 0: distilled 0.9833 | labels-only 0.9749 | distilled+int8 0.9833 | labels-only+int8 0.9749   (teacher 0.9861)
+seed 1: distilled 0.9805 | labels-only 0.9833 | distilled+int8 0.9805 | labels-only+int8 0.9833   (teacher 0.9861)
+seed 2: distilled 0.9833 | labels-only 0.9833 | distilled+int8 0.9833 | labels-only+int8 0.9833   (teacher 0.9861)
+
+real	0m15.285s
+user	0m14.816s
+sys	0m0.396s

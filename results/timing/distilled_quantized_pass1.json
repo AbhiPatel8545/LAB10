@@ -1,0 +1,32 @@
+{
+ "model": "distilled_quantized",
+ "pass": 1,
+ "seed": 0,
+ "threads": 1,
+ "warmup": 30,
+ "repeats": 300,
+ "load_average_1min_before": 0.76318359375,
+ "cpu_percent_before": 0.0,
+ "unix_time": 1795809711.4551532,
+ "batch1_p50_ms": 0.08806499999991502,
+ "batch1_p95_ms": 0.15657229998282676,
+ "batch32_p50_ms": 0.0782430000185741,
+ "batch32_p95_ms": 0.14580624995232944,
+ "size_kb": 32.0048828125,
+ "memory_mb_batch256": 5.52734375,
+ "environment": {
+  "cpu_model": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "logical_cpus": 2,
+  "ram_gb": 7.8,
+  "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "torch": "2.15.0+cu132",
+  "numpy": "2.5.3",
+  "scikit_learn": "1.9.1",
+  "matplotlib": "3.11.2",
+  "psutil": "7.2.2",
+  "quantized_engine": "x86",
+  "timing_threads": 1,
+  "gpu_used": false
+ }
+}

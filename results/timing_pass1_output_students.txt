@@ -1,0 +1,6 @@
+distilled              pass 1 | batch 1: p50 0.021 p95 0.035 ms | batch 32: p50 0.038 p95 0.070 ms | 106 KB | extra memory 4.4 MB | load avg 0.67, cpu 0%
+labels_only            pass 1 | batch 1: p50 0.020 p95 0.025 ms | batch 32: p50 0.037 p95 0.058 ms | 106 KB | extra memory 4.4 MB | load avg 0.72, cpu 0%
+/usr/local/lib/python3.13/site-packages/torch/_utils.py:467: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  device=storage.device,
+distilled_quantized    pass 1 | batch 1: p50 0.088 p95 0.157 ms | batch 32: p50 0.078 p95 0.146 ms | 32 KB | extra memory 5.5 MB | load avg 0.76, cpu 0%
+labels_only_quantized  pass 1 | batch 1: p50 0.057 p95 0.099 ms | batch 32: p50 0.070 p95 0.125 ms | 32 KB | extra memory 5.5 MB | load avg 0.80, cpu 0%
