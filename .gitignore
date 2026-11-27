@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.ipynb_checkpoints/
+.DS_Store
+
+# trained models and other large or regenerated outputs
+cache/
+*.pt
+*.pth
+*.npy
+*.npz
+*.log
