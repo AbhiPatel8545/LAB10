@@ -1,0 +1,1 @@
+baseline               pass 1 | batch 1: p50 0.270 p95 0.348 ms | batch 32: p50 0.929 p95 1.270 ms | 4404 KB | extra memory 13.1 MB | load avg 0.70, cpu 0%

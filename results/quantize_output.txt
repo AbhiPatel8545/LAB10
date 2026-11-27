@@ -1,0 +1,10 @@
+seed 0: quantized test accuracy 0.9861, agrees with float model on 1.0000 of test images, per-layer-only {'0': 0.9860724210739136, '2': 0.9860724210739136, '4': 0.9860724210739136}
+seed 1: quantized test accuracy 0.9861, agrees with float model on 1.0000 of test images, per-layer-only {'0': 0.9860724210739136, '2': 0.9860724210739136, '4': 0.9860724210739136}
+seed 2: quantized test accuracy 0.9861, agrees with float model on 1.0000 of test images, per-layer-only {'0': 0.9860724210739136, '2': 0.9860724210739136, '4': 0.9860724210739136}
+/usr/local/lib/python3.13/site-packages/torch/_utils.py:467: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  device=storage.device,
+USDT:2026-11-27 15:00:27 365:365 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-27 15:00:27 365:365 SyncActivityProfilerHandler.cpp:46] profiler_stop
+ERROR:2026-11-27 15:00:27 365:365 DeviceProperties.cpp:56] gpuGetDeviceCount failed with code 35
+storage: [{'layer': '0', 'weight_dtype': 'torch.qint8', 'weight_elements': 65536, 'weight_scheme': 'torch.per_tensor_affine', 'weight_scale': 0.0041801840998232365, 'int8_min': -109, 'int8_max': 127, 'bias_dtype': 'torch.float32', 'bias_elements': 1024}, {'layer': '2', 'weight_dtype': 'torch.qint8', 'weight_elements': 1048576, 'weight_scheme': 'torch.per_tensor_affine', 'weight_scale': 0.011535150930285454, 'int8_min': -108, 'int8_max': 127, 'bias_dtype': 'torch.float32', 'bias_elements': 1024}, {'layer': '4', 'weight_dtype': 'torch.qint8', 'weight_elements': 10240, 'weight_scheme': 'torch.per_tensor_affine', 'weight_scale': 0.011394788511097431, 'int8_min': -128, 'int8_max': 49, 'bias_dtype': 'torch.float32', 'bias_elements': 10}]
+operators: ['aten::relu', 'quantized::linear_dynamic'] | modules left in float: ['ReLU', 'ReLU']

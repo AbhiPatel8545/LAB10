@@ -1,0 +1,8 @@
+train (1438, 64) test (359, 64)
+seed 0: test accuracy 0.9861 (train accuracy 1.0000)
+seed 1: test accuracy 0.9861 (train accuracy 1.0000)
+seed 2: test accuracy 0.9861 (train accuracy 1.0000)
+
+real	1m3.707s
+user	0m54.779s
+sys	0m0.456s
