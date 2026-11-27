@@ -6,8 +6,7 @@ import torch
 import torch.nn.functional as F
 
 import lab10_starter as S
-from common import (CACHE, SEEDS, STUDENT_HIDDEN, TEACHER_HIDDEN, build_mlp, is_quantized, load_data, load_model, predictions, read_json,
-                    summarise, train_model)
+from common import CACHE, STUDENT_HIDDEN, TEACHER_HIDDEN, build_mlp, is_quantized, load_data, load_model, predictions, read_json, train_model
 from compress import ALPHA, TEMPERATURE, distillation_loss
 
 if __name__ == "__main__":

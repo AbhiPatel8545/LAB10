@@ -28,7 +28,6 @@ def per_class_by_seed():
 
 def analyse():
     pc, counts = per_class_by_seed()
-    headline = {k: [read for read in v] for k, v in {}.items()}
     mean = {k: np.mean(v, axis=0) for k, v in pc.items()}
     result = {"class_counts": counts, "models": {}}
     for key in MODELS:

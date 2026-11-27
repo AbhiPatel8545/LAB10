@@ -3,6 +3,8 @@
 Reads results/baseline.json, quantize.json, compress.json and results/timing/*_pass{1,2}.json. Writes results/table.json,
 results/table.md and figures/accuracy_vs_latency.png and figures/accuracy_vs_size.png.
 """
+import os
+
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -11,7 +13,6 @@ from matplotlib.ticker import FuncFormatter, NullFormatter
 
 from common import FIGURES, SEEDS, read_json, write_json
 from rules import accuracy_verdict, latency_verdict, memory_verdict, size_verdict
-import os
 
 ROWS = [("baseline", "baseline float32 (64-1024-1024-10)"), ("quantized", "baseline + int8"),
         ("distilled", "distilled student float32 (64-128-128-10)"), ("distilled_quantized", "distilled + int8"),

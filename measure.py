@@ -11,7 +11,6 @@ import os
 import time
 
 import psutil
-import torch
 
 import lab10_starter as S
 from common import MEMORY_BATCH, MEMORY_REPEATS, REPEATS, RESULTS, THREADS, TIMING_BATCHES, WARMUP, environment_info, is_quantized, \
