@@ -1,0 +1,10 @@
+1. split: 1438 train / 359 test, values in [0,1]; test images that also appear (identical pixels) in train: 0
+2. distillation loss: equals the library KL-divergence formula (1.470019), 0 for identical logits, equals plain cross-entropy at alpha=0
+3. students: identical initial weights for the same seed
+4. retraining baseline seed 0 gives the same test predictions as the saved model
+5. quantized              quantized layers present, max |logit difference| to float 0.4871, loads as torch.ao.nn.quantized.dynamic.modules.linear
+5. distilled_quantized    quantized layers present, max |logit difference| to float 0.4434, loads as torch.ao.nn.quantized.dynamic.modules.linear
+5. labels_only_quantized  quantized layers present, max |logit difference| to float 0.3481, loads as torch.ao.nn.quantized.dynamic.modules.linear
+6. timing protocol (threads, warm-up, repeats, seed) identical in all 12 timing files: (1, 30, 300, 0)
+7. headline = accuracy on the 359 test images (baseline seed 0: test 0.9861, train 1.0000)
+all checks passed
