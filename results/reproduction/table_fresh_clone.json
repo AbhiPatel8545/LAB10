@@ -1,0 +1,233 @@
+{
+ "rows": {
+  "baseline": {
+   "label": "baseline float32 (64-1024-1024-10)",
+   "accuracy_by_seed": [
+    0.9860724210739136,
+    0.9860724210739136,
+    0.9860724210739136
+   ],
+   "accuracy_mean": 0.9860724210739136,
+   "accuracy_min": 0.9860724210739136,
+   "accuracy_max": 0.9860724210739136,
+   "size_kb": 4404.3798828125,
+   "size_kb_pass2": 4404.7548828125,
+   "batch1_p50_ms_pass1": 0.21679099995708384,
+   "batch1_p95_ms_pass1": 0.2954090499429185,
+   "batch32_p50_ms_pass1": 0.8074585000485968,
+   "batch32_p95_ms_pass1": 2.4209468999515598,
+   "batch1_p50_ms_pass2": 0.29070350001347833,
+   "batch1_p95_ms_pass2": 0.3869707999911043,
+   "batch32_p50_ms_pass2": 1.0257899999714937,
+   "batch32_p95_ms_pass2": 1.1080454499847292,
+   "memory_mb_pass1": 13.109375,
+   "memory_mb_pass2": 13.12109375,
+   "load_average_pass1": 1.048828125,
+   "load_average_pass2": 0.92041015625
+  },
+  "quantized": {
+   "label": "baseline + int8",
+   "accuracy_by_seed": [
+    0.9860724210739136,
+    0.9860724210739136,
+    0.9860724210739136
+   ],
+   "accuracy_mean": 0.9860724210739136,
+   "accuracy_min": 0.9860724210739136,
+   "accuracy_max": 0.9860724210739136,
+   "size_kb": 1111.8173828125,
+   "size_kb_pass2": 1111.8173828125,
+   "batch1_p50_ms_pass1": 0.16017350003494357,
+   "batch1_p95_ms_pass1": 0.2622224499305048,
+   "batch32_p50_ms_pass1": 0.5435670000224491,
+   "batch32_p95_ms_pass1": 0.6578711000088333,
+   "batch1_p50_ms_pass2": 0.07517699998516036,
+   "batch1_p95_ms_pass2": 0.1378364500283169,
+   "batch32_p50_ms_pass2": 0.3289684999572273,
+   "batch32_p95_ms_pass2": 0.426969250008824,
+   "memory_mb_pass1": 11.90234375,
+   "memory_mb_pass2": 11.91015625,
+   "load_average_pass1": 1.04052734375,
+   "load_average_pass2": 0.9052734375
+  },
+  "distilled": {
+   "label": "distilled student float32 (64-128-128-10)",
+   "accuracy_by_seed": [
+    0.9832869172096252,
+    0.9805014133453369,
+    0.9832869172096252
+   ],
+   "accuracy_mean": 0.9823584159215292,
+   "accuracy_min": 0.9805014133453369,
+   "accuracy_max": 0.9832869172096252,
+   "size_kb": 106.3173828125,
+   "size_kb_pass2": 106.7548828125,
+   "batch1_p50_ms_pass1": 0.0208584999654704,
+   "batch1_p95_ms_pass1": 0.04723115011984193,
+   "batch32_p50_ms_pass1": 0.04862799994498346,
+   "batch32_p95_ms_pass1": 0.08326185005671509,
+   "batch1_p50_ms_pass2": 0.01573399981680268,
+   "batch1_p95_ms_pass2": 0.026183900172327426,
+   "batch32_p50_ms_pass2": 0.028288999942560622,
+   "batch32_p95_ms_pass2": 0.04123620011569077,
+   "memory_mb_pass1": 4.41015625,
+   "memory_mb_pass2": 4.42578125,
+   "load_average_pass1": 0.97265625,
+   "load_average_pass2": 0.97509765625
+  },
+  "distilled_quantized": {
+   "label": "distilled + int8",
+   "accuracy_by_seed": [
+    0.9832869172096252,
+    0.9805014133453369,
+    0.9832869172096252
+   ],
+   "accuracy_mean": 0.9823584159215292,
+   "accuracy_min": 0.9805014133453369,
+   "accuracy_max": 0.9832869172096252,
+   "size_kb": 32.0048828125,
+   "size_kb_pass2": 32.0673828125,
+   "batch1_p50_ms_pass1": 0.06768250000277476,
+   "batch1_p95_ms_pass1": 0.11926050001420663,
+   "batch32_p50_ms_pass1": 0.08004399990113598,
+   "batch32_p95_ms_pass1": 0.1302558499105544,
+   "batch1_p50_ms_pass2": 0.060484499954327475,
+   "batch1_p95_ms_pass2": 0.13219664980397286,
+   "batch32_p50_ms_pass2": 0.07391549991098145,
+   "batch32_p95_ms_pass2": 0.14784569995072164,
+   "memory_mb_pass1": 5.51171875,
+   "memory_mb_pass2": 5.51171875,
+   "load_average_pass1": 0.9052734375,
+   "load_average_pass2": 0.96728515625
+  },
+  "labels_only": {
+   "label": "control: label-only student float32",
+   "accuracy_by_seed": [
+    0.9749303460121155,
+    0.9832869172096252,
+    0.9832869172096252
+   ],
+   "accuracy_mean": 0.980501393477122,
+   "accuracy_min": 0.9749303460121155,
+   "accuracy_max": 0.9832869172096252,
+   "size_kb": 106.3173828125,
+   "size_kb_pass2": 106.7548828125,
+   "batch1_p50_ms_pass1": 0.034644500033209624,
+   "batch1_p95_ms_pass1": 0.060254899847223056,
+   "batch32_p50_ms_pass1": 0.06096950005485269,
+   "batch32_p95_ms_pass1": 0.12123344989731777,
+   "batch1_p50_ms_pass2": 0.018276499986313866,
+   "batch1_p95_ms_pass2": 0.030917850142486717,
+   "batch32_p50_ms_pass2": 0.03307400004359806,
+   "batch32_p95_ms_pass2": 0.0590574500620278,
+   "memory_mb_pass1": 4.41015625,
+   "memory_mb_pass2": 4.54296875,
+   "load_average_pass1": 0.97509765625,
+   "load_average_pass2": 0.97265625
+  },
+  "labels_only_quantized": {
+   "label": "control: label-only student + int8",
+   "accuracy_by_seed": [
+    0.9749303460121155,
+    0.9832869172096252,
+    0.9832869172096252
+   ],
+   "accuracy_mean": 0.980501393477122,
+   "accuracy_min": 0.9749303460121155,
+   "accuracy_max": 0.9832869172096252,
+   "size_kb": 32.0673828125,
+   "size_kb_pass2": 32.0048828125,
+   "batch1_p50_ms_pass1": 0.05813000007037772,
+   "batch1_p95_ms_pass1": 0.10101850003820805,
+   "batch32_p50_ms_pass1": 0.07037750003746623,
+   "batch32_p95_ms_pass1": 0.12552470000173344,
+   "batch1_p50_ms_pass2": 0.04401350008720328,
+   "batch1_p95_ms_pass2": 0.07199130017170323,
+   "batch32_p50_ms_pass2": 0.05115099997965444,
+   "batch32_p95_ms_pass2": 0.08898264984509298,
+   "memory_mb_pass1": 5.5,
+   "memory_mb_pass2": 5.51953125,
+   "load_average_pass1": 0.92041015625,
+   "load_average_pass2": 0.9609375
+  }
+ },
+ "comparisons": [
+  {
+   "a": "quantized",
+   "b": "baseline",
+   "accuracy": "not distinguishable",
+   "size": "smaller",
+   "memory": "lower",
+   "batch1_p50_ms": "faster",
+   "batch1_p95_ms": "faster",
+   "batch32_p50_ms": "faster",
+   "batch32_p95_ms": "not distinguishable"
+  },
+  {
+   "a": "distilled",
+   "b": "baseline",
+   "accuracy": "less accurate",
+   "size": "smaller",
+   "memory": "lower",
+   "batch1_p50_ms": "faster",
+   "batch1_p95_ms": "faster",
+   "batch32_p50_ms": "faster",
+   "batch32_p95_ms": "faster"
+  },
+  {
+   "a": "distilled_quantized",
+   "b": "baseline",
+   "accuracy": "less accurate",
+   "size": "smaller",
+   "memory": "lower",
+   "batch1_p50_ms": "faster",
+   "batch1_p95_ms": "faster",
+   "batch32_p50_ms": "faster",
+   "batch32_p95_ms": "faster"
+  },
+  {
+   "a": "distilled",
+   "b": "labels_only",
+   "accuracy": "not distinguishable",
+   "size": "same",
+   "memory": "zero (under 1 MB)",
+   "batch1_p50_ms": "not distinguishable",
+   "batch1_p95_ms": "not distinguishable",
+   "batch32_p50_ms": "not distinguishable",
+   "batch32_p95_ms": "not distinguishable"
+  },
+  {
+   "a": "distilled_quantized",
+   "b": "labels_only_quantized",
+   "accuracy": "not distinguishable",
+   "size": "same",
+   "memory": "zero (under 1 MB)",
+   "batch1_p50_ms": "not distinguishable",
+   "batch1_p95_ms": "slower",
+   "batch32_p50_ms": "not distinguishable",
+   "batch32_p95_ms": "not distinguishable"
+  },
+  {
+   "a": "distilled_quantized",
+   "b": "distilled",
+   "accuracy": "not distinguishable",
+   "size": "smaller",
+   "memory": "higher",
+   "batch1_p50_ms": "slower",
+   "batch1_p95_ms": "slower",
+   "batch32_p50_ms": "slower",
+   "batch32_p95_ms": "slower"
+  },
+  {
+   "a": "distilled_quantized",
+   "b": "quantized",
+   "accuracy": "less accurate",
+   "size": "smaller",
+   "memory": "lower",
+   "batch1_p50_ms": "not distinguishable",
+   "batch1_p95_ms": "not distinguishable",
+   "batch32_p50_ms": "faster",
+   "batch32_p95_ms": "faster"
+  }
+ ]
+}
